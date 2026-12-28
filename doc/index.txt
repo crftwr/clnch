@@ -7,7 +7,7 @@
 :開発環境: Python + VisualC++2010
 :種別: フリーウェア
 :動作環境: Windows XP/Vista/7/8
-:Webサイト: http://sites.google.com/site/craftware/
+:Webサイト: https://crftwr.github.io/
 
 .. contents::
 

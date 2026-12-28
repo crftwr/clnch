@@ -10,7 +10,7 @@
                     <Component Id="StartMenuShortcuts" Guid="5B5932A1-972F-4F46-9C87-D7A55F13643E">
                         <RemoveFolder Id="ProgramMenuDir" On="uninstall" />
                         <RegistryValue Root="HKCU" Key="Software\[Manufacturer]\[ProductName]" Type="string" Value="" />
-                        <util:InternetShortcut Id="WebsiteShortcut" Name="Craftware" Target="https://sites.google.com/site/craftware/" />
+                        <util:InternetShortcut Id="WebsiteShortcut" Name="Craftware" Target="https://crftwr.github.io/" />
                     </Component>
                 </Directory>
             </Directory>

@@ -5,7 +5,7 @@ clnch_version = "3.40"
 
 _startup_string_fmt = """\
 %s version %s:
-  http://sites.google.com/site/craftware/
+  https://crftwr.github.io/
 """
 
 def startupString():
